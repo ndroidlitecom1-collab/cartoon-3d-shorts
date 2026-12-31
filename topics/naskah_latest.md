@@ -4,7 +4,7 @@ Catatan riset: akses web/DNS tidak tersedia saat penyusunan, sehingga tautan di 
 
 ## Opsi 1: Kain Batik yang Menolak Warna [slug: batik_menolak_warna] (tipe B · skor 31/35 · lokal · fiksi, sains nyata)
 Hook: "Kain ini dicelup berkali-kali, tapi bagian yang paling penting justru tetap putih."
-Naskah (128 kata, ±58 dtk):
+Naskah (132 kata, ±60 dtk):
 Kain ini dicelup berkali-kali, tapi bagian yang paling penting justru tetap putih.
 Di sebuah rumah batik di Pekalongan, Diah menggambar motif dengan canting.
 Temannya melihat kain itu dan nyeletuk, "Kok malah ditutupi lilin?"
@@ -49,7 +49,7 @@ Catatan kejujuran: Rani dan dialog rekaan. Bau setelah hujan berasal dari campur
 
 ## Opsi 3: Es yang Dibuat dengan Menambahkan Garam [slug: es_garam] (tipe D · skor 29/35 · lokal · fiksi, sains nyata)
 Hook: "Penjual es ini menaburkan garam ke es, padahal ia sedang berusaha membuat sesuatu lebih dingin."
-Naskah (127 kata, ±58 dtk):
+Naskah (139 kata, ±63 dtk):
 Penjual es ini menaburkan garam ke es, padahal ia sedang berusaha membuat sesuatu lebih dingin.
 Di pasar sore, Bu Sari menaruh mangkuk adonan susu di tengah bongkahan es.
 Lalu ia menuang segenggam garam ke sekelilingnya.
@@ -72,7 +72,7 @@ Catatan kejujuran: Bu Sari dan anak rekaan. Garam harus tetap terpisah dari adon
 
 ## Opsi 4: Sambal yang Terasa Panas Tanpa Api [slug: sambal_panas] (tipe A · skor 30/35 · lokal · fiksi, sains nyata)
 Hook: "Cabai ini bikin mulut terasa terbakar, padahal sepiring sambalnya sama sekali tidak menyala."
-Naskah (124 kata, ±56 dtk):
+Naskah (121 kata, ±55 dtk):
 Cabai ini bikin mulut terasa terbakar, padahal sepiring sambalnya sama sekali tidak menyala.
 Di warung, Bimo menantang temannya mencoba sambal paling merah.
 Temannya menggigit, lalu buru-buru mengipasi mulut.
