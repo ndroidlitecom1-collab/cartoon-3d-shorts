@@ -4,7 +4,7 @@ Catatan riset: akses web/DNS tidak tersedia saat penyusunan, sehingga tautan di 
 
 ## Opsi 1: Kain Batik yang Menolak Warna [slug: batik_menolak_warna] (tipe B · skor 31/35 · lokal · fiksi, sains nyata)
 Hook: "Kain ini dicelup berkali-kali, tapi bagian yang paling penting justru tetap putih."
-Naskah (132 kata, ±60 dtk):
+Naskah (129 kata, ±59 dtk):
 Kain ini dicelup berkali-kali, tapi bagian yang paling penting justru tetap putih.
 Di sebuah rumah batik di Pekalongan, Diah menggambar motif dengan canting.
 Temannya melihat kain itu dan nyeletuk, "Kok malah ditutupi lilin?"
@@ -26,7 +26,7 @@ Catatan kejujuran: Diah dan dialog rekaan; urutan proses disederhanakan. Verifik
 
 ## Opsi 2: Bau Hujan yang Keluar dari Tanah [slug: bau_hujan_tanah] (tipe C · skor 30/35 · lokal · fiksi, sains nyata)
 Hook: "Hujan pertama menyentuh tanah, lalu udara mendadak berbau seperti kebun yang hidup."
-Naskah (129 kata, ±59 dtk):
+Naskah (132 kata, ±60 dtk):
 Hujan pertama menyentuh tanah, lalu udara mendadak berbau seperti kebun yang hidup.
 Di kampung dekat sawah, Rani membuka jendela setelah berminggu-minggu panas.
 Ayahnya bilang, "Itu bau tanah basah."
@@ -49,7 +49,7 @@ Catatan kejujuran: Rani dan dialog rekaan. Bau setelah hujan berasal dari campur
 
 ## Opsi 3: Es yang Dibuat dengan Menambahkan Garam [slug: es_garam] (tipe D · skor 29/35 · lokal · fiksi, sains nyata)
 Hook: "Penjual es ini menaburkan garam ke es, padahal ia sedang berusaha membuat sesuatu lebih dingin."
-Naskah (139 kata, ±63 dtk):
+Naskah (136 kata, ±62 dtk):
 Penjual es ini menaburkan garam ke es, padahal ia sedang berusaha membuat sesuatu lebih dingin.
 Di pasar sore, Bu Sari menaruh mangkuk adonan susu di tengah bongkahan es.
 Lalu ia menuang segenggam garam ke sekelilingnya.
@@ -94,7 +94,7 @@ Catatan kejujuran: Bimo dan temannya rekaan. Sensitivitas tiap orang berbeda; su
 
 ## Opsi 5: Jari yang Berubah Keriput Saat Direndam [slug: jari_keriput] (tipe E · skor 28/35 · lokal-sehari-hari · sains nyata)
 Hook: "Jari yang lama direndam air berubah keriput, tapi bukan karena kulitnya sekadar mengembang."
-Naskah (127 kata, ±58 dtk):
+Naskah (139 kata, ±63 dtk):
 Jari yang lama direndam air berubah keriput, tapi bukan karena kulitnya sekadar mengembang.
 Bayangkan kamu membantu ibu mencuci piring sampai tanganmu lama terendam.
 Ujung jarimu mulai berkerut seperti kulit buah yang sudah lama disimpan.
